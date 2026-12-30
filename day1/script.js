@@ -1,3 +1,5 @@
+console.log("Hello world")
+
 // datatypes
 var a = 10;
 var bb = "hello";
@@ -38,8 +40,15 @@ console.log(c);
 
 var ab = 10
 var ba = "10"
-if (a==b){
+if (ab==ba){
     console.log(-1);
+}
+
+if (ab===ba){
+    console.log("equal")
+} else {
+    console.log("not equal");
+    
 }
 
 
